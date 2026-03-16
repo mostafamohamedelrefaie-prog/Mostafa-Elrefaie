@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostafa Elrefaie - Commercial Engineer CV</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-color: #f4f4f9;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: var(--white);
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        /* Updated Header Section for Side-by-Side Layout */
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-left {
+            text-align: left;
+            flex: 1;
+        }
+
+        .header-right {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-left: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header h2 {
+            margin: 10px 0 20px 0;
+            font-weight: 300;
+            color: var(--accent-color);
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.9em;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+        }
+
+        /* Main Layout */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr; /* Sidebar | Main Body */
+            gap: 0;
+        }
+
+        /* Sidebar (Skills & Education) */
+        .sidebar {
+            background-color: #eef2f5;
+            padding: 30px;
+            border-right: 1px solid #ddd;
+        }
+
+        .sidebar h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .skill-tag {
+            background: var(--white);
+            border: 1px solid #ddd;
+            padding: 5px 10px;
+            margin-bottom: 8px;
+            display: inline-block;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .education-block {
+            margin-bottom: 20px;
+        }
+
+        /* Work Experience Section */
+        .experience-section {
+            padding: 30px;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .job {
+            margin-bottom: 30px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: var(--primary-color);
+        }
+
+        .job-company {
+            font-style: italic;
+            color: #666;
+        }
+
+        .job-date {
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .header-left {
+                text-align: center;
+            }
+            .contact-info {
+                justify-content: center;
+            }
+            .header-right {
+                margin-left: 0;
+                margin-top: 20px;
+            }
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            .job-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <!-- Left Side: Name, Title, and Contact Info -->
+        <div class="header-left">
+            <h1>Mostafa Elrefaie</h1>
+            <!-- Updated Title from SNR to Senior -->
+            <h2>Senior QS – Commercial Engineer</h2>
+            <div class="contact-info">
+                <span>📍 Riyadh, Saudi Arabia</span>
+                <span>📞 +966-0570921311</span>
+                <span>📞 +966-0540388019 (WhatsApp)</span>
+                <span>✉️ mostafa.mohamed.elrefaie@gmail.com</span>
+            </div>
+        </div>
+        
+        <!-- Right Side: QR Code and LinkedIn Link -->
+        <div class="header-right">
+            <img src="QR Code  .png" alt="LinkedIn QR Code" style="width: 100px; height: 100px; border-radius: 5px; border: 2px solid white;">
+            <span>🔗 <a href="YOUR_LINKEDIN_URL_HERE" style="color: var(--white); text-decoration: underline; font-size: 0.9em;">LinkedIn Profile</a></span>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <!-- Sidebar: Skills & Education -->
+        <aside class="sidebar">
+            <h3>Profile</h3>
+            <p style="font-size: 0.9em; margin-bottom: 20px;">
+                Commercial Engineer with 11+ years of experience in the construction industry, specializing in cost management, commercial operations, and technical office functions. Skilled in both pre- and post-construction phases across diverse projects in KSA and Egypt (residential, commercial, industrial, hospitality, and infrastructure).
+            </p>
+
+            <h3>Skills & Tools</h3>
+            <div>
+                <span class="skill-tag">Candy Estimating Software</span>
+                <span class="skill-tag">AutoCAD Civil 3D</span>
+                <span class="skill-tag">Revit Modeling</span>
+                <span class="skill-tag">FIDIC Contracts</span>
+                <span class="skill-tag">Cost Control</span>
+                <span class="skill-tag">Quantity Surveying</span>
+                <span class="skill-tag">Tender Preparation</span>
+                <span class="skill-tag">Project Management</span>
+            </div>
+
+            <h3 style="margin-top: 30px;">Education</h3>
+            <div class="education-block">
+                <strong>B.Sc Civil Engineering</strong><br>
+                Misr Engineering, Egypt<br>
+                <span style="color: #666; font-size: 0.9em;">Oct 2011 — Jun 2016</span><br>
+                <em>Grade: Very Good (Project: Excellent)</em>
+            </div>
+
+            <h3 style="margin-top: 30px;">Certifications</h3>
+            <ul style="font-size: 0.85em; padding-left: 15px;">
+                <li>PMP Preparation Course (35 PDUs)</li>
+                <li>Guide to Pass the CCP exam</li>
+                <li>Mastering Payment in FIDIC Contracts</li>
+            </ul>
+        </aside>
+
+        <!-- Main Body: Experience -->
+        <main class="experience-section">
+            <h3 class="section-title">Professional Experience</h3>
+
+            <!-- Zamil Construction -->
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Senior QS – Commercial Engineer</div>
+                        <div class="job-company">Zamil Construction Company (Dammam, KSA)</div>
+                    </div>
+                    <div class="job-date">Aug 2024 — Present</div>
+                </div>
+                <ul>
+                    <li>Create and implement the QS Department with efficient workflow and best practices.</li>
+                    <li>Improve invoicing by creating comprehensive templates for unbilled amounts and site progress tracking.</li>
+                    <li>Prepare detailed monthly cash flow dashboards with forecasted payments.</li>
+                    <li>Develop detailed BOQs and perform accurate quantity take-offs.</li>
+                    <li>Certify subcontractor/supplier payments and manage variation orders.</li>
+                    <li><strong>Key Projects:</strong> SLIC-01 & 02 (Client: SAMI), Maersk Jeddah (Client: Maersk).</li>
+                </ul>
+            </div>
+
+            <!-- Alrawaf -->
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Senior Commercial / QS Engineer</div>
+                        <div class="job-company">Alrawaf – Green Riyadh (Riyadh, KSA)</div>
+                    </div>
+                    <div class="job-date">Aug 2023 — Aug 2024</div>
+                </div>
+                <ul>
+                    <li><strong>Managed Change Orders:</strong> Spearheaded/executed two significant change orders reflected accurately in budgets.</li>
+                    <li><strong>Secured 11 Approved IPCs:</strong> Ensured timely payments and positive cash flow.</li>
+                    <li><strong>Cost Savings:</strong> Implemented measures resulting in a 10% reduction in material costs.</li>
+                    <li><strong>Mentoring:</strong> Trained two junior engineers in QS methods and measurement techniques.</li>
+                </ul>
+            </div>
+
+            <!-- CCC / Hassan Allam -->
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Civil – Commercial – QS Engineer</div>
+                        <div class="job-company">CCC & Hassan Allam JV (New Alamein, Egypt)</div>
+                    </div>
+                    <div class="job-date">Sep 2021 — Aug 2023</div>
+                </div>
+                <ul>
+                    <li>Managed commercial aspects for Towers, Mosque, and 4km Landscape/Lake project.</li>
+                    <li>Prepared invoice payments and measured repair costs for defective/unused works.</li>
+                    <li>Performed quantity take-offs to identify conflicts between subcontractor and client figures.</li>
+                    <li>Prepared productivity reports and surveyed quantities for new claims/variations.</li>
+                    <li>Assisted in preparing final BOQs and negotiated variation costs with consultants.</li>
+                </ul>
+            </div>
+
+            <!-- Palm Hills -->
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Technical Office Engineer</div>
+                        <div class="job-company">Palm Hills In-house (North Coast, Egypt)</div>
+                    </div>
+                    <div class="job-date">Nov 2019 — Sep 2021</div>
+                </div>
+                <ul>
+                    <li>Participated in implementing technical office policies and procedures.</li>
+                    <li>Prepared shop drawings, coordination drawings, and managed submittals.</li>
+                    <li>Studied contract documents (BOQ, design drawings) and managed RFIs.</li>
+                    <li>Coordinated with other trades to resolve engineering conflicts.</li>
+                </ul>
+            </div>
+
+            <!-- Al Ahly / Sabbour -->
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Technical Office Engineer</div>
+                        <div class="job-company">Al Ahly for Real Estate "Sabbour" (New Cairo)</div>
+                    </div>
+                    <div class="job-date">Apr 2018 — Sep 2021</div>
+                </div>
+                <ul>
+                    <li>Prepared invoice payments for projects and subcontractors.</li>
+                    <li>Prepared shop and coordination drawings based on design drawings.</li>
+                    <li>Updated shop drawing logs and coordinated approvals with consultants.</li>
+                </ul>
+            </div>
+
+             <!-- Hermas -->
+             <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Technical Office Engineer</div>
+                        <div class="job-company">Hermas Construction (Oct & New Cairo)</div>
+                    </div>
+                    <div class="job-date">Jan 2014 — Mar 2018</div>
+                </div>
+                <ul>
+                    <li>Contributed to Porto October and Hyde Park projects.</li>
+                    <li>Worked with stakeholders including ECG and Dar El-Handasah.</li>
+                    <li>Freelance work: Prepared shop drawings and AutoCAD Structural Detailing (ASD).</li>
+                </ul>
+            </div>
+            
+            <!-- Egyptian Army -->
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Site & Technical Office Engineer</div>
+                        <div class="job-company">Egyptian Army - Special Forces</div>
+                    </div>
+                    <div class="job-date">Mar 2017 — Mar 2018</div>
+                </div>
+                <ul>
+                    <li>Responsible for design, quantity estimation, and site work.</li>
+                    <li>Projects included Swimming Pool, 4200 m² Landscape, and Soldiers' Barracks.</li>
+                </ul>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+</body>
+</html>
+```
